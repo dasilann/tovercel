@@ -9,13 +9,11 @@ function App() {
 <p> __________ 1 counter ___________</p>              
     <Mycounter n={3}></Mycounter>
     <Mycounter n={-5}></Mycounter>
-    <br> </br>
-
+    <br></br>
     <p>____________  2 Echo ________________</p>
 
     <Myecho inptxt="init txt"></Myecho>
     <br></br>
-
     <p>____________  3 Tuggle ________________</p>
 
 
